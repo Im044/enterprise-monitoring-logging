@@ -1,3 +1,6 @@
+# GitHub Package: Enterprise Monitoring & Logging Stack - Published via GitHub Actions
+# Package Registry: ghcr.io/Im044/enterprise-monitoring-logging
+
 version: '3.8'
 
 services:
