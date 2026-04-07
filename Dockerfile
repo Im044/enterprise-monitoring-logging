@@ -19,6 +19,7 @@ COPY KUBERNETES-GUIDE.md /app/KUBERNETES-GUIDE.md
 COPY README.md /app/README.md
 
 WORKDIR /app
+# Version: 1.0.0
 
 # Default command - show usage
 CMD ["/bin/sh", "-c", "echo 'Enterprise Monitoring & Logging Stack' && echo 'Use docker-compose up -d to start the stack' && cat SETUP.md"]
